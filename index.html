@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>بيت القهوة | The Coffee House</title>
+  <meta name="description" content="بيت القهوة في عيلبون: قهوة طازجة، فطور وأطباق شهية، حلويات ممتازة وجلسات داخلية وخارجية. مفتوح يومياً من الساعة 10:00 صباحاً." />
+
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="بيت القهوة | The Coffee House" />
+  <meta property="og:description" content="قهوة طازجة، طعام وحلويات في قلب عيلبون. تقييم 4.8 من 5." />
+  <meta property="og:image" content="images/about.jpg" />
+  <meta name="theme-color" content="#241914" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+
+<body>
+
+  <header id="header">
+    <div class="topbar">
+      <span data-ar="أهلاً بكم في بيت القهوة - عيلبون"
+            data-en="Welcome to The Coffee House - Eilabun">
+        أهلاً بكم في بيت القهوة - عيلبون
+      </span>
+    </div>
+
+    <nav aria-label="القائمة الرئيسية">
+      <a href="#home" class="logo">
+        <span class="logo-icon" aria-hidden="true">☕</span>
+        <span data-ar="بيت القهوة" data-en="The Coffee House">بيت القهوة</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <a href="#about" data-ar="عن المطعم" data-en="About">عن المطعم</a>
+        <a href="#menu" data-ar="قائمة الطعام" data-en="Menu">قائمة الطعام</a>
+        <a href="#reviews" data-ar="المراجعات" data-en="Reviews">المراجعات</a>
+        <a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="language-btn" id="languageBtn" type="button" aria-label="Switch to English">English</button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="navLinks">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="badge">
+            <span aria-hidden="true">★</span>
+            <span data-ar="تقييم 4.8 من 5 - أكثر من 201 مراجعة"
+                  data-en="4.8 out of 5 - Over 201 reviews">
+              تقييم 4.8 من 5 - أكثر من 201 مراجعة
+            </span>
+          </div>
+
+          <h1>
+            <span data-ar="نكهة" data-en="A Taste">نكهة</span>
+            <br>
+            <span data-ar="تجمعنا" data-en="That Brings Us Together">تجمعنا</span>
+          </h1>
+
+          <p data-ar="استمتع بالقهوة الطازجة، الأطباق الشهية، والحلويات الرائعة في أجواء مريحة وعصرية في قلب عيلبون."
+             data-en="Enjoy fresh coffee, delicious dishes, and wonderful desserts in a modern and relaxing atmosphere in the heart of Eilabun.">
+            استمتع بالقهوة الطازجة، الأطباق الشهية، والحلويات الرائعة في أجواء مريحة وعصرية في قلب عيلبون.
+          </p>
+
+          <div class="buttons">
+            <a href="#menu" class="btn btn-primary">
+              <span aria-hidden="true">🍽️</span>
+              <span data-ar="شاهد قائمة الطعام" data-en="View Menu">شاهد قائمة الطعام</span>
+            </a>
+
+            <a href="tel:+97246827477" class="btn btn-light">
+              <span aria-hidden="true">☎</span>
+              <span data-ar="احجز طاولتك" data-en="Book a Table">احجز طاولتك</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="quick-info">
+      <div class="container">
+        <div class="info-grid">
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">★</div>
+            <div>
+              <strong>4.8 / 5</strong>
+              <small data-ar="201 مراجعة" data-en="201 Reviews">201 مراجعة</small>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">₪</div>
+            <div>
+              <strong>50–100 ₪</strong>
+              <small data-ar="للشخص الواحد" data-en="Per Person">للشخص الواحد</small>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">⏰</div>
+            <div>
+              <strong data-ar="يفتح 10:00 صباحاً" data-en="Opens at 10:00 AM">يفتح 10:00 صباحاً</strong>
+              <small data-ar="مفتوح للحجوزات" data-en="Reservations Available">مفتوح للحجوزات</small>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">📍</div>
+            <div>
+              <strong data-ar="عيلبون، إسرائيل" data-en="Eilabun, Israel">عيلبون، إسرائيل</strong>
+              <small data-ar="موقع مميز" data-en="Great Location">موقع مميز</small>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="container">
+        <div class="about-grid">
+
+          <div class="about-image">
+            <img src="images/about.jpg" width="1100" height="818"
+                 alt="صالة بيت القهوة - The Coffee House seating area">
+            <div class="experience">
+              <strong>4.8 ★</strong>
+              <span data-ar="تجربة محبوبة" data-en="Loved Experience">تجربة محبوبة</span>
+            </div>
+          </div>
+
+          <div class="about-text">
+            <div class="section-title">
+              <div class="overline" data-ar="مرحباً بكم" data-en="WELCOME">مرحباً بكم</div>
+              <h2 data-ar="مكانك المفضل للقهوة والطعام"
+                  data-en="Your Favorite Place for Coffee &amp; Food">
+                مكانك المفضل للقهوة والطعام
+              </h2>
+            </div>
+
+            <p data-ar="في بيت القهوة نؤمن أن الطعام الجيد والقهوة الممتازة يجمعان الناس. نقدم لكم تجربة مميزة تبدأ من أول رشفة وتنتهي بابتسامة."
+               data-en="At The Coffee House, we believe that great food and excellent coffee bring people together. We offer a special experience that starts with the first sip and ends with a smile.">
+              في بيت القهوة نؤمن أن الطعام الجيد والقهوة الممتازة يجمعان الناس. نقدم لكم تجربة مميزة تبدأ من أول رشفة وتنتهي بابتسامة.
+            </p>
+
+            <p data-ar="سواء كنت تبحث عن إفطار هادئ، غداء مع الأصدقاء أو عشاء مميز، نرحب بك دائماً."
+               data-en="Whether you are looking for a quiet breakfast, lunch with friends, or a special dinner, you are always welcome.">
+              سواء كنت تبحث عن إفطار هادئ، غداء مع الأصدقاء أو عشاء مميز، نرحب بك دائماً.
+            </p>
+
+            <ul class="feature-list">
+              <li data-ar="جلسات داخلية وخارجية" data-en="Indoor &amp; outdoor seating">جلسات داخلية وخارجية</li>
+              <li data-ar="مناسب للعائلات والأطفال" data-en="Family &amp; child friendly">مناسب للعائلات والأطفال</li>
+              <li data-ar="قهوة وحلويات رائعة" data-en="Great coffee &amp; desserts">قهوة وحلويات رائعة</li>
+              <li data-ar="مواقف سيارات مجانية" data-en="Free parking">مواقف سيارات مجانية</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-title">
+          <div class="overline" data-ar="قائمتنا" data-en="OUR MENU">قائمتنا</div>
+          <h2 data-ar="اختيارات لذيذة لكل وقت"
+              data-en="Delicious Choices for Every Moment">
+            اختيارات لذيذة لكل وقت
+          </h2>
+          <p data-ar="قائمة تجريبية قابلة للتعديل حسب أطباق وأسعار المطعم الفعلية."
+             data-en="Sample menu items that can be edited according to the restaurant's actual dishes and prices.">
+            قائمة تجريبية قابلة للتعديل حسب أطباق وأسعار المطعم الفعلية.
+          </p>
+        </div>
+
+        <div class="menu-tabs" role="group" aria-label="تصنيفات القائمة">
+          <button class="tab-btn active" type="button" data-category="all" aria-pressed="true"
+                  data-ar="الكل" data-en="All">الكل</button>
+          <button class="tab-btn" type="button" data-category="breakfast" aria-pressed="false"
+                  data-ar="الإفطار" data-en="Breakfast">الإفطار</button>
+          <button class="tab-btn" type="button" data-category="main" aria-pressed="false"
+                  data-ar="الأطباق الرئيسية" data-en="Main Dishes">الأطباق الرئيسية</button>
+          <button class="tab-btn" type="button" data-category="dessert" aria-pressed="false"
+                  data-ar="الحلويات" data-en="Desserts">الحلويات</button>
+          <button class="tab-btn" type="button" data-category="drinks" aria-pressed="false"
+                  data-ar="المشروبات" data-en="Drinks">المشروبات</button>
+        </div>
+
+        <div class="menu-grid">
+
+          <article class="menu-item" data-category="breakfast">
+            <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=700&q=80"
+                 alt="فطور البيت - House Breakfast" loading="lazy" decoding="async" width="700" height="467">
+            <div class="menu-details">
+              <h3 data-ar="فطور البيت" data-en="House Breakfast">فطور البيت</h3>
+              <p data-ar="بيض، خبز طازج، جبنة، خضروات وسلطة موسمية."
+                 data-en="Eggs, fresh bread, cheese, vegetables and seasonal salad.">
+                بيض، خبز طازج، جبنة، خضروات وسلطة موسمية.
+              </p>
+              <span class="price">₪55</span>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="breakfast">
+            <img src="images/croissant.jpg" alt="كرواسون بالزبدة والمربى - Butter Croissant with Jam"
+                 loading="lazy" decoding="async" width="1100" height="818">
+            <div class="menu-details">
+              <h3 data-ar="كرواسون بالزبدة" data-en="Butter Croissant">كرواسون بالزبدة</h3>
+              <p data-ar="كرواسون طازج بالزبدة يقدم مع مربى الفراولة."
+                 data-en="Fresh butter croissant served with strawberry jam.">
+                كرواسون طازج بالزبدة يقدم مع مربى الفراولة.
+              </p>
+              <span class="price">₪25</span>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="main">
+            <img src="images/salad.jpg" alt="سلطة القهوة - Coffee House Salad"
+                 loading="lazy" decoding="async" width="1100" height="818">
+            <div class="menu-details">
+              <h3 data-ar="سلطة القهوة" data-en="Coffee House Salad">سلطة القهوة</h3>
+              <p data-ar="خضروات طازجة، جبنة، مكسرات وصلصة خاصة."
+                 data-en="Fresh vegetables, cheese, nuts and special dressing.">
+                خضروات طازجة، جبنة، مكسرات وصلصة خاصة.
+              </p>
+              <span class="price">₪48</span>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="main">
+            <img src="images/pasta.jpg" alt="باستا كريمية - Creamy Pasta"
+                 loading="lazy" decoding="async" width="1100" height="818">
+            <div class="menu-details">
+              <h3 data-ar="باستا كريمية" data-en="Creamy Pasta">باستا كريمية</h3>
+              <p data-ar="باستا طازجة مع صلصة كريمية وأعشاب عطرية."
+                 data-en="Fresh pasta with creamy sauce and aromatic herbs.">
+                باستا طازجة مع صلصة كريمية وأعشاب عطرية.
+              </p>
+              <span class="price">₪62</span>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="dessert">
+            <img src="images/cake.jpg" alt="قطعة كيك الشوكولاتة - Chocolate Cake Slice"
+                 loading="lazy" decoding="async" width="1100" height="818">
+            <div class="menu-details">
+              <h3 data-ar="قطعة كيك الشوكولاتة" data-en="Chocolate Cake">قطعة كيك الشوكولاتة</h3>
+              <p data-ar="كيك شوكولاتة غني يقدم مع صوص الشوكولاتة."
+                 data-en="Rich chocolate cake served with chocolate sauce.">
+                كيك شوكولاتة غني يقدم مع صوص الشوكولاتة.
+              </p>
+              <span class="price">₪29</span>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="dessert">
+            <img src="images/cheesecake.jpg" alt="تشيز كيك بالصوص - Cheesecake with Berry Sauce"
+                 loading="lazy" decoding="async" width="1100" height="818">
+            <div class="menu-details">
+              <h3 data-ar="تشيز كيك" data-en="Cheesecake">تشيز كيك</h3>
+              <p data-ar="تشيز كيك كريمي يقدم مع صوص التوت الطازج."
+                 data-en="Creamy cheesecake served with fresh berry sauce.">
+                تشيز كيك كريمي يقدم مع صوص التوت الطازج.
+              </p>
+              <span class="price">₪27</span>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="drinks">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80"
+                 alt="قهوة اليوم - Coffee of the Day" loading="lazy" decoding="async" width="700" height="1050">
+            <div class="menu-details">
+              <h3 data-ar="قهوة اليوم" data-en="Coffee of the Day">قهوة اليوم</h3>
+              <p data-ar="قهوة طازجة محضرة بعناية من أجود الحبوب."
+                 data-en="Fresh coffee carefully prepared from quality beans.">
+                قهوة طازجة محضرة بعناية من أجود الحبوب.
+              </p>
+              <span class="price">₪16</span>
+            </div>
+          </article>
+
+          <article class="menu-item" data-category="drinks">
+            <img src="images/mocktail.jpg" alt="كوكتيل فواكه بلا كحول - Fresh Fruit Mocktail"
+                 loading="lazy" decoding="async" width="1100" height="818">
+            <div class="menu-details">
+              <h3 data-ar="كوكتيل منعش" data-en="Refreshing Mocktail">كوكتيل منعش</h3>
+              <p data-ar="مزيج بلا كحول من الفواكه الطازجة والنعناع."
+                 data-en="A non-alcoholic blend of fresh fruits and mint.">
+                مزيج بلا كحول من الفواكه الطازجة والنعناع.
+              </p>
+              <span class="price">₪24</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="review-section" id="reviews">
+      <div class="container">
+        <div class="section-title">
+          <div class="overline" data-ar="آراء الزوار" data-en="CUSTOMER REVIEWS">آراء الزوار</div>
+          <h2 data-ar="ماذا يقول ضيوفنا؟" data-en="What Our Guests Say?">
+            ماذا يقول ضيوفنا؟
+          </h2>
+          <p data-ar="تجربة جميلة، قهوة رائعة وأجواء مناسبة للجميع."
+             data-en="A beautiful experience, great coffee, and an atmosphere for everyone.">
+            تجربة جميلة، قهوة رائعة وأجواء مناسبة للجميع.
+          </p>
+        </div>
+
+        <div class="review-grid">
+          <div class="review-card">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <span class="sr-only">5 / 5</span>
+            <p data-ar="مكان جميل جداً، الطعام لذيذ والخدمة ممتازة. بالتأكيد سأعود مرة أخرى."
+               data-en="A beautiful place, delicious food and excellent service. I will definitely come back.">
+              مكان جميل جداً، الطعام لذيذ والخدمة ممتازة. بالتأكيد سأعود مرة أخرى.
+            </p>
+            <div class="reviewer" data-ar="زائر سعيد" data-en="Happy Guest">زائر سعيد</div>
+          </div>
+
+          <div class="review-card">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <span class="sr-only">5 / 5</span>
+            <p data-ar="القهوة ممتازة والحلويات رائعة. المكان هادئ ومريح."
+               data-en="The coffee is excellent and the desserts are wonderful. The place is quiet and relaxing.">
+              القهوة ممتازة والحلويات رائعة. المكان هادئ ومريح.
+            </p>
+            <div class="reviewer" data-ar="عميل دائم" data-en="Regular Customer">عميل دائم</div>
+          </div>
+
+          <div class="review-card">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <span class="sr-only">5 / 5</span>
+            <p data-ar="جلسات خارجية جميلة ومناسبة للعائلات، مع مواقف سيارات متوفرة."
+               data-en="Beautiful outdoor seating, family-friendly, with available parking.">
+              جلسات خارجية جميلة ومناسبة للعائلات، مع مواقف سيارات متوفرة.
+            </p>
+            <div class="reviewer" data-ar="زائر من المنطقة" data-en="Local Visitor">زائر من المنطقة</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-title">
+          <div class="overline" data-ar="زورونا اليوم" data-en="VISIT US TODAY">زورونا اليوم</div>
+          <h2 data-ar="نحن بانتظاركم" data-en="We Are Waiting for You">
+            نحن بانتظاركم
+          </h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3 data-ar="معلومات التواصل" data-en="Contact Information">معلومات التواصل</h3>
+
+            <div class="contact-line">
+              <div class="icon" aria-hidden="true">📍</div>
+              <div>
+                <strong data-ar="العنوان" data-en="Address">العنوان</strong>
+                <span data-ar="عيلبون، إسرائيل" data-en="Eilabun, Israel">عيلبون، إسرائيل</span>
+              </div>
+            </div>
+
+            <div class="contact-line">
+              <div class="icon" aria-hidden="true">☎</div>
+              <div>
+                <strong data-ar="الهاتف" data-en="Phone">الهاتف</strong>
+                <a class="num" href="tel:+97246827477">+972 4-682-7477</a>
+              </div>
+            </div>
+
+            <div class="contact-line">
+              <div class="icon" aria-hidden="true">⏰</div>
+              <div>
+                <strong data-ar="ساعات العمل" data-en="Opening Hours">ساعات العمل</strong>
+                <span data-ar="يفتح يومياً من الساعة 10:00 صباحاً"
+                      data-en="Open daily from 10:00 AM">
+                  يفتح يومياً من الساعة 10:00 صباحاً
+                </span>
+              </div>
+            </div>
+
+            <div class="buttons" style="margin-top: 25px;">
+              <a class="btn btn-primary"
+                 href="https://www.google.com/maps/search/?api=1&query=RCP2%2BCJ%20Eilabun%20Israel"
+                 target="_blank" rel="noopener">
+                <span aria-hidden="true">🗺️</span>
+                <span data-ar="الاتجاهات" data-en="Get Directions">الاتجاهات</span>
+              </a>
+
+              <a class="btn" style="background:#1877f2;color:white;"
+                 href="https://www.facebook.com/TheCoffeeHouse.il"
+                 target="_blank" rel="noopener">
+                <span aria-hidden="true">f</span>
+                <span data-ar="فيسبوك" data-en="Facebook">فيسبوك</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-box">
+            <iframe
+              title="خريطة موقع بيت القهوة في عيلبون"
+              src="https://www.google.com/maps?q=RCP2%2BCJ+Eilabun,+Israel&z=15&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <a class="whatsapp" href="https://wa.me/97246827477" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true" focusable="false">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.05-.52-.099-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413" />
+    </svg>
+  </a>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+        <div>
+          <h3>☕ <span data-ar="بيت القهوة" data-en="The Coffee House">بيت القهوة</span></h3>
+          <p data-ar="قهوة، طعام، حلويات وأوقات جميلة في عيلبون."
+             data-en="Coffee, food, desserts and beautiful moments in Eilabun.">
+            قهوة، طعام، حلويات وأوقات جميلة في عيلبون.
+          </p>
+        </div>
+
+        <div>
+          <h4 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+          <a href="#about" data-ar="عن المطعم" data-en="About">عن المطعم</a>
+          <a href="#menu" data-ar="قائمة الطعام" data-en="Menu">قائمة الطعام</a>
+          <a href="#reviews" data-ar="المراجعات" data-en="Reviews">المراجعات</a>
+        </div>
+
+        <div>
+          <h4 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h4>
+          <a class="num" href="tel:+97246827477">+972 4-682-7477</a>
+          <a href="https://www.facebook.com/TheCoffeeHouse.il" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://wa.me/97246827477" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+
+      </div>
+
+      <div class="copyright">
+        &copy; <span id="year"></span>
+        <span data-ar="بيت القهوة. جميع الحقوق محفوظة."
+              data-en="The Coffee House. All rights reserved.">
+          بيت القهوة. جميع الحقوق محفوظة.
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const languageBtn = document.getElementById("languageBtn");
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    const header = document.getElementById("header");
+
+    let currentLanguage = "ar";
+
+    function changeLanguage(language) {
+      currentLanguage = language;
+
+      document.documentElement.lang = language;
+      document.documentElement.dir = language === "ar" ? "rtl" : "ltr";
+
+      document.querySelectorAll("[data-ar]").forEach(element => {
+        element.textContent = element.getAttribute(`data-${language}`);
+      });
+
+      languageBtn.textContent = language === "ar" ? "English" : "العربية";
+      languageBtn.setAttribute(
+        "aria-label",
+        language === "ar" ? "Switch to English" : "التبديل إلى العربية"
+      );
+
+      try {
+        localStorage.setItem("coffeeLanguage", language);
+      } catch (error) {
+        // Private mode or file:// may block storage. The page still works.
+      }
+    }
+
+    function closeMenu() {
+      navLinks.classList.remove("active");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.setAttribute("aria-label", "فتح القائمة");
+    }
+
+    languageBtn.addEventListener("click", () => {
+      changeLanguage(currentLanguage === "ar" ? "en" : "ar");
+    });
+
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("active");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      menuBtn.setAttribute("aria-label", isOpen ? "إغلاق القائمة" : "فتح القائمة");
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        closeMenu();
+      }
+    });
+
+    window.addEventListener("scroll", () => {
+      header.classList.toggle("scrolled", window.scrollY > 40);
+    });
+
+    const tabs = document.querySelectorAll(".tab-btn");
+    const menuItems = document.querySelectorAll(".menu-item");
+
+    tabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        tabs.forEach(item => {
+          item.classList.remove("active");
+          item.setAttribute("aria-pressed", "false");
+        });
+        tab.classList.add("active");
+        tab.setAttribute("aria-pressed", "true");
+
+        const category = tab.dataset.category;
+
+        menuItems.forEach(item => {
+          if (category === "all" || item.dataset.category === category) {
+            item.classList.remove("hidden");
+          } else {
+            item.classList.add("hidden");
+          }
+        });
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    let savedLanguage = "ar";
+    try {
+      savedLanguage = localStorage.getItem("coffeeLanguage") || "ar";
+    } catch (error) {
+      savedLanguage = "ar";
+    }
+
+    changeLanguage(savedLanguage === "en" ? "en" : "ar");
+  </script>
+
+</body>
+</html>
